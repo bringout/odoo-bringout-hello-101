@@ -20,14 +20,14 @@
                         <t t-else="">
                             <div class="hello-message">
                                 <i class="fa fa-hand-o-right text-primary"></i>
-                                <span t-esc="state.message"></span>
+                                <span t-out="state.message"></span>
                             </div>
                             
                             <t t-if="state.userInfo">
                                 <div class="hello-info">
                                     <small class="text-muted">
-                                        Welcome <strong t-esc="state.userInfo.name"></strong>
-                                        from <strong t-esc="state.userInfo.company"></strong>
+                                        Welcome <strong t-out="state.userInfo.name"></strong>
+                                        from <strong t-out="state.userInfo.company"></strong>
                                     </small>
                                 </div>
                             </t>
