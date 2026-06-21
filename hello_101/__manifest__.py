@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 {
     'name': 'Hello 101',
-    'version': '16.0.1.0.0',
+    'version': '19.0.1.0.0',
     'category': 'Custom',
     'summary': 'Hello 101',
     'description': """
